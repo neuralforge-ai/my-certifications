@@ -1,11 +1,12 @@
 # 🏆 My Certifications & Achievements
 
-👋 Hi! I'm neuralforge-ai — a 4th semester student passionate about AI, Cybersecurity, and Data Science.
+👋 Hi! I'm Amna Khalid — a 5th semester student passionate about AI, Cybersecurity, and Data Science.
 
 ## 🤖 AI & Technology Certificates
 
 | Certificate | Issued By | Topic |
 |-------------|-----------|-------|
+| One Million Prompters | Dubai Future Foundation & Dubai Center for AI | Prompt engineering for AI systems |
 | AI for Professionals | HP Foundation | Using AI in professional environments |
 | Critical Thinking in AI Era | HP Foundation | Evaluating and thinking critically about AI |
 | Cybersecurity Awareness | HP Foundation | Online safety and cyber threats |
